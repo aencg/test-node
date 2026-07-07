@@ -1,0 +1,13 @@
+{
+  "name": "test-node",
+  "version": "1.0.0",
+  "description": "Simple Node.js REST controller project",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
